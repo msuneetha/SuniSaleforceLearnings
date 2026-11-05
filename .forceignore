@@ -1,0 +1,116 @@
+# List files or directories below to ignore them when running force:source:push, force:source:pull, and force:source:status
+# More information: https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_exclude_source.htm
+#
+
+package.xml
+
+# LWC configuration files
+**/jsconfig.json
+**/.eslintrc.json
+
+# --- Folders & Directories (Flattened) ---
+**/standardValueSetTranslations/*
+**/externalClientApps/*
+**/extlClntAppOauthSettings/*
+
+# --- Sharing Rules ---
+**/sharingRules/AI*.sharingRules-meta.xml
+**/sharingRules/Act*.sharingRules-meta.xml
+**/sharingRules/AppointmentInvitation.sharingRules-meta.xml
+**/sharingRules/Web*.sharingRules-meta.xml
+**/sharingRules/Data*.sharingRules-meta.xml
+
+# --- Profiles & Permission Sets (Case Corrected) ---
+**/profiles/Analytics*.profile-meta.xml
+**/profiles/Anypoint*.profile-meta.xml
+**/permissionSets/sfdcInternalInt__sfdc_platformmetabolism_slagent.permissionSet-meta.xml
+**/permissionSetGroups/force__*.permissionSetGroup-meta.xml
+**/profiles/Work*.profile-meta.xml
+**/profiles/Custom*.profile-meta.xml
+**/profiles/Cross*.profile-meta.xml
+
+# --- App Menus & Custom Applications ---
+**/appMenu/AppSwitcher.appMenu-meta.xml
+**/customApplications/standard__*
+
+# --- Objects & Fields ---
+**/objects/AppointmentCategory/**
+**/objects/AppointmentInvitation/**
+**/objects/AgentWork/**
+**/objects/PendingServiceRouting/**
+**/objects/AI*/**
+**/objects/ActivationTarget/**
+**/objects/ActivationTargetPlatform/**
+**/objects/ActiveScratchOrg/**
+**/objects/ActvTgtPlatformFieldValue/**
+**/objects/WorkType*/**
+**/objects/WorkItem*/**
+**/objects/Web*/**
+**/objects/Wait*/**
+**/objects/Data*/**
+**/objects/Appointment/**
+**/objects/AssignedResource/**
+**/objects/BuyerGroup/**
+**/objects/CartCheckoutSession/**
+**/objects/CartDeliveryGroup*/**
+**/objects/Cart*/**
+**/objects/CaseRelatedIssue/**
+**/objects/ChangeRequest/**
+**/objects/ChangeRequestRelated*/**
+**/objects/Devops*/**
+
+# --- Layouts ---
+**/layouts/AppointmentInvitation*.layout-meta.xml
+**/layouts/WorkType*.layout-meta.xml
+**/layouts/WorkPlan*.layout-meta.xml
+
+# --- Settings ---
+**/settings/Address.settings-meta.xml
+**/settings/AgentPlatform.settings-meta.xml
+**/settings/Analytics.settings-meta.xml
+
+# --- External Client Apps & Integrations ---
+**/extlClntAppGlobalOauthSettings/mulesoft_connector_glbloauth.extlClntAppGlobalOauthSettings-meta.xml
+**/extlClntAppOauthConfigurablePolicies/mulesoft_connector_oauthPlcy.extlClntAppOauthConfigurablePolicies-meta.xml
+**/extlClntAppConfigurablePolicies/mulesoft_connector_plcy.extlClntAppConfigurablePolicies-meta.xml
+
+**/extlClntAppGlobalOauthSettings/Client_Credentials_Oauth_glbloauth.extlClntAppGlobalOauthSettings-meta.xml
+**/extlClntAppOauthConfigurablePolicies/Client_Credentials_Oauth_oauthPlcy.extlClntAppOauthConfigurablePolicies-meta.xml
+**/extlClntAppConfigurablePolicies/Client_Credentials_Oauth_plcy.extlClntAppConfigurablePolicies-meta.xml
+
+
+# --- Legacy & Cloud Services ---
+**/managedContentType/news.managedContentType-meta.xml
+**/translations/en_US.translations-meta.xml
+**/entitlementProcesses/standard*.entitlementProcess-meta.xml
+**/serviceChannels/sfdc_phone*.serviceChannel-meta.xml
+
+#----Applications----
+**/customApplications/standard__*.customApplication-meta.xml
+
+#--- Translations ---
+**/Translations/en_US.translations-meta.xml
+
+#--- External Client App Global OAuth Settings ---
+# Correct pluralized directory mappings for External Client Apps
+**/extlClntAppGlobalOauthSettingss/mulesoft_connector_glbloauth.extlClntAppGlobalOauthSettings-meta.xml
+**/extlClntAppOauthConfigurablePoliciess/mulesoft_connector_oauthPlcy.extlClntAppOauthConfigurablePolicies-meta.xml
+**/extlClntAppConfigurablePoliciess/mulesoft_connector_plcy.extlClntAppConfigurablePolicies-meta.xml
+
+**/appointmentSchedulingPolicy/default_appointment_scheduling_policy.appointmentSchedulingPolicy-meta.xml
+
+
+#--- Managed Content Types ---
+**/managedContentType/news*
+**/managedContentType/cms_image.managedContentType-meta.xml
+**/managedContentType/cms_document.managedContentType-meta.xml
+
+**/appointmentSchedulingPolicy/default_appointment_scheduling_policy.AppointmentSchedulingPolicy-meta.xml
+
+#--- Transaction Security Policy ---
+**/transactionSecurityPolicies/sfdc_default_ReportExport_Protection.transactionSecurityPolicy-meta.xml
+
+# LWC Jest
+**/__tests__/**
+
+node_modules/

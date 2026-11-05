@@ -1,0 +1,13 @@
+{
+  "orgName": "Agentforce Dev Org",
+  "edition": "Developer",
+  "features": [
+    "EnableSetPasswordInApi",
+    "LiveAgent"
+  ],
+  "settings": {
+    "omniChannelSettings": {
+      "enableOmniChannel": true
+    }
+  }
+}
